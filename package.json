@@ -34,7 +34,7 @@
     "@astronautlabs/twine": "^1.1.5",
     "bindings": "^1.5.0",
     "cmake-js": "^8.0.0",
-    "libyuv": "^0.2.2",
+    "libyuv": "^0.2.4",
     "nan": "^2.26.2",
     "node-addon-api": "^8.9.0"
   },
